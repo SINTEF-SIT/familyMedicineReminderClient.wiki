@@ -4,9 +4,7 @@
 
 When you open the app for the very first time, you will see the welcome screen. Here you need to create your account. Both a user and a guardian will be able to create reminders and medications for himself, but a guardian has the ability to monitor other users. This requires the accounts to be linked (read how to link in the linking section). A guardian gets an overview of all his linked users' reminders and medications, and can also create and edit them. 
 
-BILDE 
-[[Welcome.JPG]]
-![](Welcome.JPG)
+[[images/Welcome.JPG]]
 
 ##Dashboard
 
@@ -20,15 +18,19 @@ BILDE
 
 At the medication screen you will see a list of all your medications. This is your medication cabinet where you can store all your medicine. Each medicine has a name and shows how many units you have left of each medication. To delete a medication, press the 'X' in the corner. 
 
+[[images/Medications2.JPG]]
+
 ###Create New Medication
 
 To create a new medication, press the '+' button. Enter a name and how many units you have of the medicine. Choose from the list which type of unit the medication has, for example pills, inhalations or mg. 
+
+[[images/NewMedication.JPG]]
 
 ##Reminders
 
 At the reminders screen you will see a list of all your reminders. Each reminder has a name, a time and a date. If the reminder is repeating, it will list which days the reminder goes off and an end date. If no end date is set, it will say ''Continuous'' and go on as long as the reminder is active. You can choose whether they are active or not with the switch. To delete a reminder, press the 'X' in the corner. 
 
-BILDE AV REMINDERS, full skjerm med FAB
+BILDE AV REMINDERS, full skjerm med FAB, må fjerne ID nummeret midt på skjermen først
 
 ###Create New Reminder
 
@@ -38,7 +40,7 @@ BILDE AV NEW REMINDER BLANK
 
 If you want the reminder to go off more than one time, set the 'Repetition' switch on and two more fields will appear. Set an end date for when the reminder should stop going off (optional), and choose which days you want to be reminded.
 
-BILDE AV REPEAT
+[[images/RepeatReminder.JPG]]
 
 If the reminder is a reminder to take one of your medicines, turn on the 'Attach medication' switch and choose the medicine from the list. In the 'Dosage' field, you set how many units of the medicine you should take when the reminder occur. 
 
