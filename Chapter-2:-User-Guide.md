@@ -12,7 +12,7 @@ This is the home screen and will be the first screen you see when opening the ap
 
 If you are a guardian you will see both yours and your linked users' reminders, but you can only mark your own as done. 
 
-BILDE
+FIKS BILDE MED DINE OG KIDSA SINE REMINDERS
 
 ##Medication
 
