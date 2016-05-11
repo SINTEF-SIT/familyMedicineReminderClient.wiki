@@ -1,0 +1,23 @@
+#Getting Started
+
+Download and Install Android Studio
+
+http://developer.android.com/tools/studio/index.html
+Here you can download and learn more about Android Studio. It is Google's IDE for Android development.
+
+##Fork and clone the repositories from GitHub
+
+Go to GitHub and fork the repositories. Forking means that you are making a copy for your self. Then you have to clone the project to your computer.
+How to fork and clone: https://help.github.com/articles/fork-a-repo/
+
+Links to the repositories: 
+Client: https://github.com/SINTEF-SIT/familyMedicineReminderClient
+Server: https://github.com/SINTEF-SIT/familyMedicineReminder
+
+##Import the project to Android Studio
+
+Open Android Studio, select import project and locate the project for the client. 
+
+Download APK?
+
+SKRIV SERVERSHIT HER
