@@ -1,6 +1,6 @@
 #Getting Started
 
-Download and Install Android Studio
+##Download and Install Android Studio
 
 http://developer.android.com/tools/studio/index.html
 Here you can download and learn more about Android Studio. It is Google's IDE for Android development.
