@@ -36,7 +36,7 @@ BILDE AV REMINDERS, full skjerm med FAB, må fjerne ID nummeret midt på skjerme
 
 To create a new reminder, press the '+' button. Enter name, date and time. 
 
-BILDE AV NEW REMINDER BLANK
+[[images/NewReminder.JPG]]
 
 If you want the reminder to go off more than one time, set the 'Repetition' switch on and two more fields will appear. Set an end date for when the reminder should stop going off (optional), and choose which days you want to be reminded.
 
