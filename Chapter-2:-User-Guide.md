@@ -5,6 +5,7 @@
 When you open the app for the very first time, you will see the welcome screen. Here you need to create your account. Both a user and a guardian will be able to create reminders and medications for himself, but a guardian has the ability to monitor other users. This requires the accounts to be linked (read how to link in the linking section). A guardian gets an overview of all his linked users' reminders and medications, and can also create and edit them. 
 
 BILDE 
+[[Welcome.JPG]]![](Welcome.JPG)
 
 ##Dashboard
 
