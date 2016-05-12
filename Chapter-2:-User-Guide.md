@@ -16,7 +16,7 @@ FIKS BILDE MED DINE OG KIDSA SINE REMINDERS
 
 ##Medication
 
-At the medication screen you will see a list of all your medications. This is your medication cabinet where you can store all your medicine. Each medicine has a name and shows how many units you have left of each medication. To delete a medication, press the 'X' in the corner. 
+At the medication screen you will see a list of all your medications. This is your medication cabinet where you can store all your medicine. Each medicine has a name and shows how many units you have left of each medication. When you run out of medicine, you will get a notification. To delete a medication, press the 'X' in the corner. 
 
 [[images/Medications2.JPG]]
 
@@ -46,7 +46,9 @@ If the reminder is a reminder to take one of your medicines, turn on the 'Attach
 
 ##Linking
 
-If you want to link a guardian with a user, the participants must navigate to the linking screen. The user will have an ID on his screen which the guardian types into the text field on his screen. Green checkmark indicates success. Red indicates failure. Yellow indicates that it's trying to link.
+If you want to link a guardian with a user, the participants must navigate to the linking screen. The user will have an ID on his screen which the guardian types into the text field on his screen. Green checkmark indicates success, red indicates failure. Yellow indicates that it's trying to link.
+
+When linked, the guardian can see and edit the linked users' reminders and medication by pressing the arrow at the top of the screen. A dropdown list will appear with the linked users. 
 
 MER HER OM HVORDAN MAN KAN SKIFTE TIL USER'S REMINDERS
 
