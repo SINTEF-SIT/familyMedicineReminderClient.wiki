@@ -51,6 +51,6 @@ If you want to link a guardian with a user, the participants must navigate to th
 
 When linked, the guardian can see and edit the linked users' reminders and medication by pressing the arrow at the top of the screen. A dropdown list will appear with the linked users. 
 
-MER HER OM HVORDAN MAN KAN SKIFTE TIL USER'S REMINDERS
+[[images/Linking.png]]
 
 ##Settings
