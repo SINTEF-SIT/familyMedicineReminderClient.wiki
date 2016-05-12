@@ -14,6 +14,7 @@ If you are a guardian you will see both yours and your linked users' reminders, 
 
 [[images/Dashboard.png]]
 
+
 ##Medication
 
 At the medication screen you will see a list of all your medications. This is your medication cabinet where you can store all your medicine. Each medicine has a name and shows how many units you have left of each medication. When you run out of medicine, you will get a notification. To delete a medication, press the 'X' in the corner. 
