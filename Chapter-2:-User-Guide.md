@@ -50,8 +50,10 @@ If the reminder is a reminder to take one of your medicines, turn on the 'Attach
 
 If you want to link a guardian with a user, the participants must navigate to the linking screen. The user will have an ID on his screen which the guardian types into the text field on his screen. Green checkmark indicates success, red indicates failure. Yellow indicates that it's trying to link.
 
+[[images/Linking.png]]
+
 When linked, the guardian can see and edit the linked users' reminders and medication by pressing the arrow at the top of the screen. A dropdown list will appear with the linked users. 
 
-[[images/Linking.png]]
+[[images/LinkedUsers.png]]
 
 ##Settings
