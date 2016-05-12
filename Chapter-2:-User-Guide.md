@@ -10,7 +10,7 @@ When you open the app for the very first time, you will see the welcome screen. 
 
 This is the home screen and will be the first screen you see when opening the app. This gives you a list of today's reminders to give you a quick overview to see which medicines you have taken and which you are missing. If it's not taken yet, the button will say “mark as taken”. When you press it, it will be marked as taken and show the time when it was taken. 
 
-If you are a guardian you will see both yours and your linked users' reminders, but you can only mark your own as done. 
+If you are a guardian you will see both yours and your linked users' reminders, but you can only mark your own as done.  If the linked users have not marked a reminder as taken/done, the guardian will receive a notification after a certain grace period (you can set this grace period in the settings)
 
 MÅ HA NYTT BILDE, TIDSPUNKTET ER MONGOLOID
 [[images/Dashboard.png]]
@@ -52,8 +52,17 @@ If you want to link a guardian with a user, the participants must navigate to th
 
 [[images/Linking.png]]
 
-When linked, the guardian can see and edit the linked users' reminders and medication by pressing the arrow at the top of the screen. A dropdown list will appear with the linked users. 
+When linked, the guardian can see and edit the linked users' reminders and medication by pressing the arrow at the top of the screen. Choose the user you want to see from the dropdown menu that appears. 
 
 [[images/LinkedUsers.png]]
 
+For guardians, the dashboard will show all reminders that takes place today, for all the linked users. If the linked users have not marked a reminder as taken/done, the guardian will receive a notification after a certain grace period (you can set this grace period in the settings)
+
 ##Settings
+
+With the “Notify of changes” switch, you can choose if you want to be notified of changes made by the guardian if you are a linked user, and vice versa. 
+Snooze delay sets how many minutes you want the reminder to wait until it notifies you again.
+
+Guardians can set a grace period which sets the period where you will not get a notification if the child has failed to take their medicine.
+
+OPPDATERT BILDE
