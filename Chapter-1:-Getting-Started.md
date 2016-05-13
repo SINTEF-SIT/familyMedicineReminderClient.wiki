@@ -20,4 +20,4 @@ Open Android Studio, select import project and locate the project for the client
 
 Download APK?
 
-##SKRIV SERVERSHIT HER
+LINK TIL SERVER-REPO
