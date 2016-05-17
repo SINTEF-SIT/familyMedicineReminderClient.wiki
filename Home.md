@@ -1,3 +1,4 @@
 Welcome to the familyMedicineReminderClient wiki!
 
-This software is licensed under the Apache License Version 2.0
+###License###
+This project is licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0)
