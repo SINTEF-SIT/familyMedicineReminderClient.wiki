@@ -9,10 +9,10 @@
 
 ###[3.2 Synchronization](#32-synchronization)
 
-* **[3.2.1 SyncAdapter](#321-sync-adapter)**
-* **[3.2.2 JobManager](#322-job-manager)**
-* **[3.2.3 Linking](#323-linking)**
-* **[3.2.3.1 Google Cloud Messaging](#3231-google-cloud-messaging)**
+* **[3.2.1 Google Cloud Messaging](#3231-google-cloud-messaging)**
+* **[3.2.2 SyncAdapter](#321-sync-adapter)**
+* **[3.2.3 JobManager](#322-job-manager)**
+* **[3.2.4 Linking](#323-linking)**
 
 ###[3.3 Scheduling](#32-scheduling)
 
@@ -26,6 +26,8 @@
 ## General
 
 The Android application MyCyFAPP has a complex architecture and is tightly coupled to the backend, but could with slight modifications be made to work without a back-end. This chapter tries to present the architecture behind the client and how it is connected to various services such as the back-end and google cloud messaging service. The chapter is divided into sections concerning the different components of the application, and each section will explain the architecture the respective component, as well as how it interacts with the other components and architectural decisions.
+
+![Client Package Diagram](https://raw.githubusercontent.com/SINTEF-SIT/familyMedicineReminderClient/master/wiki_static/client_package_diagram.png)
 
 ## 3.1 User Interface
 
@@ -47,4 +49,22 @@ Each fragment containing a list or a so called RecyclerView, requires an Adapter
 
 ### 3.1.4 Dialogs
 
+## 3.2 Synchronization
 
+### 3.2.1 Google Cloud Messaging
+
+### 3.2.2 SyncAdapter
+
+### 3.2.3 JobManager
+
+### 3.2.4 Linking
+
+## 3.3 Scheduling
+
+### 3.3.1 AlarmManager
+
+### 3.3.2 Notifications
+
+## 3.4 Storage
+
+### 3.4.1 SQLite 
