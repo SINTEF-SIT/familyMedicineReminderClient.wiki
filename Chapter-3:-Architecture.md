@@ -1,6 +1,6 @@
 ## Content:
 
-###[3.1 Mobile](#31-mobile)
+###[3.1 ](#31-mobile)
 
 * **[3.1.1 AlarmService](#311-alarmservice)**
 * **[3.1.1.1 Notification](#3111-notification)**
