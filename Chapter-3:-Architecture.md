@@ -2,10 +2,10 @@
 
 ###[3.1 User Interface](#31-user interface)
 
-* **[3.1.1 Fragments](#311-fragments)**
-* **[3.1.2 Adapters](#312-adapters)**
-* **[3.1.3 Dialogs](#313-dialogs)**
-* **[3.1.4 MainActivity](#314-mainactivity)**
+* **[3.1.1 MainActivity](#314-mainactivity)**
+* **[3.1.2 Fragments](#311-fragments)**
+* **[3.1.3 Adapters](#312-adapters)**
+* **[3.1.4 Dialogs](#313-dialogs)**
 
 ###[3.2 Synchronization](#32-synchronization)
 
@@ -22,3 +22,29 @@
 ### [3.4 Storage](#23-storage)
 
 * **[3.4.1 SQLite](#341-sqlite)**
+
+## General
+
+The Android application MyCyFAPP has a complex architecture and is tightly coupled to the backend, but could with slight modifications be made to work without a back-end. This chapter tries to present the architecture behind the client and how it is connected to various services such as the back-end and google cloud messaging service. The chapter is divided into sections concerning the different components of the application, and each section will explain the architecture the respective component, as well as how it interacts with the other components and architectural decisions.
+
+## 3.1 User Interface
+
+The applications user interface is the component which is presenting the data to the user and allows the user to interact with it. We decided to use a navigation drawer because it is thoroughly used in android stock applications, which Android users should be familiar with. It also allowed us to use Android Fragments to maintain the different screens to present to the user, this design choice was done according to good practices, even though there is some debates regarding what is the better choice. 
+
+### 3.1.1 MainActivity
+
+### 3.1.2 Fragments
+
+Android Fragments have been used to represent the different views which are presented to the user, eg. Dashboard, Edit Reminder, Reminders, Settings, etc.. They are lightweight alternatives to Android Activities and allow passing data easily between different fragments, contrary to Activities which require serialising of data when passing from one Activity to another.
+
+Upon starting the application, the mandatory MainActivity is loaded and a full screen container within the MainActivity is filled with the the WelcomeFragment upon first use, otherwise the DashboardListFragment is put in the container. Then the fragments in the container are replaced with another on user actions such as navigating in the drawer, or pressing a reminder or medication. In addition, each fragment which is replaced is put on the back stack history which lets the user go back to the previous fragment when pressing the Android back button.
+
+### 3.1.3 Adapters
+
+Each fragment containing a list or a so called RecyclerView, requires an Adapter which serves to manage and fill the list with formatted data. The adapters are connected to the database and 
+
+
+
+### 3.1.4 Dialogs
+
+
