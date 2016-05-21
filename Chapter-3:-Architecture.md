@@ -17,7 +17,8 @@
 ###[3.3 Scheduling](#32-scheduling)
 
 * **[3.3.1 AlarmManager](#331-alarmmanager)**
+* **[3.3.2 Notifications](#332-notifications)**
 
-### [3.3 Storage](#23-storage)
+### [3.4 Storage](#23-storage)
 
-* **[3.3.1 SQLite](#331-sqlite)**
+* **[3.4.1 SQLite](#341-sqlite)**
