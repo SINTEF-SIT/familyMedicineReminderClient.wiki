@@ -1,36 +1,23 @@
 ## Content:
 
-###[3.1 ](#31-mobile)
+###[3.1 User Interface](#31-user interface)
 
-* **[3.1.1 AlarmService](#311-alarmservice)**
-* **[3.1.1.1 Notification](#3111-notification)**
-* **[3.1.1.2 Notification/Alarm States](#3112-notification/alarmstates)**
-* **[3.1.1.3 Fall Detection Response](#3113-fall-detection-response)**
-* **[3.1.1.4 Broader Sensor Support](#3114-broader-sensor-support)**
-* **[3.1.1.5 BootReceiver](#3115-bootreceiver)**
-* **[3.1.2 MainActivity](#312-mainactivity)**
+* **[3.1.1 Fragments](#311-fragments)**
+* **[3.1.2 Adapters](#312-adapters)**
+* **[3.1.3 Dialogs](#313-dialogs)**
+* **[3.1.4 MainActivity](#314-mainactivity)**
 
-###[3.2 Wear](#32-wear)
+###[3.2 Synchronization](#32-synchronization)
 
-* **[3.2.1 Lifecycle](#321-lifecycle)**
-* **[3.2.2 Connection](#322-connection)**
-* **[3.2.3 Defined Messages](#323-defined-messages)**
-* **[3.2.4 Testing Modes](#324-testing-modes)**
-* **[3.2.5 AlarmView](#325-alarmview)**
-* **[3.2.6 Sensor Handling](#326-sensor-handling)**
-* **[3.2.6.1 Push Mode](#3261-push-mode)**
-* **[3.2.6.2 Pull Mode](#3262-pull-mode)**
-* **[3.2.6.3 Buffer](#3263-buffer)**
-* **[3.2.7 Battery](#327-battery)**
+* **[3.2.1 SyncAdapter](#321-sync-adapter)**
+* **[3.2.2 JobManager](#322-job-manager)**
+* **[3.2.3 Linking](#323-linking)**
+* **[3.2.3.1 Google Cloud Messaging](#3231-google-cloud-messaging)**
 
-### [3.3 Controller](#23-controller)
+###[3.3 Scheduling](#32-scheduling)
 
-* **[3.3.1 Sensor System](#331-sensor-system)**
-* **[3.3.1.3 Limitations in Android](#3313-limitations-in-android)**
-* **[3.3.2 Package System](#332-package-system)**
-* **[3.3.3 Algorithm](#333-algorithm)**
+* **[3.3.1 AlarmManager](#331-alarmmanager)**
 
-### [3.4 Resources](#24-resources)
+### [3.3 Storage](#23-storage)
 
--
-## Class Diagram
+* **[3.3.1 SQLite](#331-sqlite)**
