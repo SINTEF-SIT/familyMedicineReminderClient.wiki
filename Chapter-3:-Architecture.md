@@ -7,19 +7,19 @@
 * **[3.1.3 Adapters](#313-adapters)**
 * **[3.1.4 Dialogs](#314-dialogs)**
 
-### **[3.2 Synchronization](#32-synchronization)**
+### [3.2 Synchronization](#32-synchronization-1)
 
 * **[3.2.1 Google Cloud Messaging](#3231-google-cloud-messaging)**
 * **[3.2.2 SyncAdapter](#321-sync-adapter)**
 * **[3.2.3 JobManager](#322-job-manager)**
 * **[3.2.4 Linking](#323-linking)**
 
-### **[3.3 Scheduling](#32-scheduling)**
+### [3.3 Scheduling](#32-scheduling-1)
 
 * **[3.3.1 AlarmManager](#331-alarmmanager)**
 * **[3.3.2 Notifications](#332-notifications)**
 
-### **[3.4 Storage](#23-storage)**
+### [3.4 Storage](#23-storage-1)
 
 * **[3.4.1 SQLite](#341-sqlite)**
 
@@ -52,7 +52,7 @@ Each fragment containing a list or a so called RecyclerView, requires an Adapter
 
 ### 3.1.4 Dialogs
 
-## 3.2 Synchronization
+## 3.2 Synchronization 
 
 ### 3.2.1 Google Cloud Messaging
 
@@ -60,14 +60,14 @@ Each fragment containing a list or a so called RecyclerView, requires an Adapter
 
 ### 3.2.3 JobManager
 
-### 3.2.4 Linking
+### 3.2.4 Linking 
 
-## 3.3 Scheduling
+## 3.3 Scheduling 
 
 ### 3.3.1 AlarmManager
 
 ### 3.3.2 Notifications
 
-## 3.4 Storage
+## 3.4 Storage 
 
 ### 3.4.1 SQLite 
