@@ -40,7 +40,7 @@ The applications user interface is the component which is presenting the data to
 
 MainActivity is loaded when the application is loaded and is the main process of the application. The Activity has an unstable lifecycle which required the application to be designed  such that only user interaction relied on the Activity to be alive.  Therefore, it only contains fragment handling, receiving messages from the event bus, and presenting data when the application is in the foreground. 
 
-> The following chapters on Synchronization will describe the other process which is independent of the MainActivity.
+> The following chapter Synchronization will describe the processes that work independently of MainActivity.
 
 ### 3.1.2 Fragments
 
