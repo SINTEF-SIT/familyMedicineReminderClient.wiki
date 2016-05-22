@@ -38,6 +38,10 @@ The applications user interface is the component which is presenting the data to
 
 ### 3.1.1 MainActivity
 
+MainActivity is loaded when the application is loaded and is the main process of the application. The Activity has an unstable lifecycle which required the application to be designed  such that only user interaction relied on the Activity to be alive.  Therefore, it only contains fragment handling, receiving messages from the event bus, and presenting data when the application is in the foreground. 
+
+> The following chapters on Synchronization will describe the other process which is independent of the MainActivity.
+
 ### 3.1.2 Fragments
 
 Android Fragments have been used to represent the different views which are presented to the user, eg. Dashboard, Edit Reminder, Reminders, Settings, etc.. They are lightweight alternatives to Android Activities and allow passing data easily between different fragments, contrary to Activities which require serialising of data when passing from one Activity to another.
