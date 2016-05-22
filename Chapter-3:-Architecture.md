@@ -50,6 +50,23 @@ Upon starting the application, the mandatory MainActivity is loaded and a full s
 
 ### 3.1.3 Adapters
 
+The Fragments MedicationListFragment, ReminderListFragment and DashBoardListFragment contains a RecyclerView. The RecyclerViews attaches an Adapter which is responsible for accessing the data items and making a View for each item in the dataset. The items in our case, are instances of the models Medication and Reminder. The Adapters uses ViewHolders to display the items. This is done by inflating the ViewHolder with a predefined style contained in a .xml file. 
+      
+Method for creating a ViewHolder for a Medication:   
+
+    public ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
+        View view = LayoutInflater.from(parent.getContext())
+                .inflate(R.layout.fragment_medication_item, parent, false);
+        return new ViewHolder(view);
+    }
+
+
+By using RecyclerViews with Adapters, we can dynamically update the ViewHolders as the data changes due to deletion, updates or synchronizing. When the data contained in a RecyclerView changes, the adapter is notified by calling:     
+
+    recView.getAdapter().notifyDataSetChanged();
+
+This will instantly update the displayed ViewHolders with the new data.
+
 Each fragment containing a list or a so called RecyclerView, requires an Adapter which serves to manage and fill the list with formatted data. The adapters are connected to the database and 
 
 ### 3.1.4 Dialogs
