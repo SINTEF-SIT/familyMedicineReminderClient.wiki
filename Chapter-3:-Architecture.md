@@ -2,10 +2,10 @@
 
 ###[3.1 User Interface](#31-user interface)
 
-* **[3.1.1 MainActivity](#314-mainactivity)**
-* **[3.1.2 Fragments](#311-fragments)**
-* **[3.1.3 Adapters](#312-adapters)**
-* **[3.1.4 Dialogs](#313-dialogs)**
+* **[3.1.1 MainActivity](#311-mainactivity)**
+* **[3.1.2 Fragments](#312-fragments)**
+* **[3.1.3 Adapters](#313-adapters)**
+* **[3.1.4 Dialogs](#314-dialogs)**
 
 ###[3.2 Synchronization](#32-synchronization)
 
