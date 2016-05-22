@@ -5,9 +5,9 @@
 ##Project description##
 The [MyCyFAPP project](http://www.mycyfapp.eu/en/) is concerned with helping people who suffer from cystic fibrosis. This piece of software is the client of a suite intended to help people remember taking their medicine, as well as allowing parents or guardians to overview this process. The client was made for the course IT2901 at [NTNU](http://www.ntnu.no) for the Norwegian research organisation [SINTEF](http://www.sintef.no).
 
-[Chapter 1: Getting Started](Chapter 1: Getting Started)     
-[Chapter 2: User Guide](Chapter 2: User Guide)   
-[Chapter 3: Architecture](Chapter 3: Architecture)   
+[Chapter 1: Getting Started](https://github.com/SINTEF-SIT/familyMedicineReminderClient/wiki/Chapter-1:-Getting-Started)     
+[Chapter 2: User Guide](https://github.com/SINTEF-SIT/familyMedicineReminderClient/wiki/Chapter-2:-User-Guide)   
+[Chapter 3: Architecture](https://github.com/SINTEF-SIT/familyMedicineReminderClient/wiki/Chapter-3:-Architecture)   
 
 ###Collaborators###
 
