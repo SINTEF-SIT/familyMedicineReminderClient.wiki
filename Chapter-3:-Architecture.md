@@ -1,25 +1,25 @@
 ## Content:
 
-###* **[3.1 User Interface](#31-user-interface)**
+### **[3.1 User Interface](#31-user-interface)**
 
 * **[3.1.1 MainActivity](#311-mainactivity)**
 * **[3.1.2 Fragments](#312-fragments)**
 * **[3.1.3 Adapters](#313-adapters)**
 * **[3.1.4 Dialogs](#314-dialogs)**
 
-###[3.2 Synchronization](#32-synchronization)
+### **[3.2 Synchronization](#32-synchronization)**
 
 * **[3.2.1 Google Cloud Messaging](#3231-google-cloud-messaging)**
 * **[3.2.2 SyncAdapter](#321-sync-adapter)**
 * **[3.2.3 JobManager](#322-job-manager)**
 * **[3.2.4 Linking](#323-linking)**
 
-###[3.3 Scheduling](#32-scheduling)
+### **[3.3 Scheduling](#32-scheduling)**
 
 * **[3.3.1 AlarmManager](#331-alarmmanager)**
 * **[3.3.2 Notifications](#332-notifications)**
 
-### [3.4 Storage](#23-storage)
+### **[3.4 Storage](#23-storage)**
 
 * **[3.4.1 SQLite](#341-sqlite)**
 
