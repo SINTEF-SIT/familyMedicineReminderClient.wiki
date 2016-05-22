@@ -1,6 +1,6 @@
 ## Content:
 
-###[3.1 User Interface](#31-user-interface)
+###*[3.1 User Interface](#31-user-interface)
 
 * **[3.1.1 MainActivity](#311-mainactivity)**
 * **[3.1.2 Fragments](#312-fragments)**
