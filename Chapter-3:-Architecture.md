@@ -52,9 +52,9 @@ Upon starting the application, the mandatory MainActivity is loaded and a full s
 
 Each fragment containing a list or a so called RecyclerView, requires an Adapter which serves to manage and fill the list with formatted data. The adapters are connected to the database and 
 
-
-
 ### 3.1.4 Dialogs
+
+Various Dialogs are used throughout the application. For instance, the EditReminderFragment uses both a DatePickerDialog and a TimePickerDialog to let the user input their selected time and date for their Reminder. Furthermore, AlertDialogs are used to notify the user of requests such as LinkingRequests and instead of some notifications when the application is in the foreground. 
 
 ## 3.2 Synchronization 
 
