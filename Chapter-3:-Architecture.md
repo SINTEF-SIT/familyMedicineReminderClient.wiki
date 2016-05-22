@@ -27,8 +27,10 @@
 
 The Android application MyCyFAPP has a complex architecture and is tightly coupled to the backend, but it is built in a way that it with slight modifications could be made to work without a back-end. This chapter tries to present the architecture behind the client and how it is connected to various services such as the back-end and google cloud messaging service. The chapter is divided into sections concerning the different components of the application, and each section will explain the architecture the respective component, as well as how it interacts with the other components and architectural decisions.
 
+Below is the Package Diagram of the Android application with some packages removed for simplicity. The diagram shows an overview of how the different components (separated by packages) interact with each other. Remarks: the MainActivity is the main entry point and almost every other package is dependent on it.
+
 ![Client Package Diagram](https://raw.githubusercontent.com/SINTEF-SIT/familyMedicineReminderClient/master/wiki_static/client_package_diagram.png)
-> Figure: 3.0.1 Package diagram depicting the dependencies within the application.
+> Figure: 3.0.1 Package Diagram depicting the dependencies within the application.
 
 ## 3.1 User Interface
 
