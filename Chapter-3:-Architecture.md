@@ -1,6 +1,6 @@
 ## Content:
 
-### **[3.1 User Interface](#31-user-interface)**
+### [3.1 User Interface](#31-user-interface-)
 
 * **[3.1.1 MainActivity](#311-mainactivity)**
 * **[3.1.2 Fragments](#312-fragments)**
@@ -32,7 +32,7 @@ Below is the Package Diagram of the Android application with some packages remov
 ![Client Package Diagram](https://raw.githubusercontent.com/SINTEF-SIT/familyMedicineReminderClient/master/wiki_static/client_package_diagram.png)
 > Figure: 3.0.1 Package Diagram depicting the dependencies within the application.
 
-## 3.1 User Interface
+## 3.1 User Interface 
 
 The applications user interface is the component which is presenting the data to the user and allows the user to interact with it. We decided to use a navigation drawer because it is thoroughly used in android stock applications, which Android users should be familiar with. It also allowed us to use Android Fragments to maintain the different screens to present to the user, this design choice was done according to good practices, even though there is some debates regarding what is the better choice. 
 
