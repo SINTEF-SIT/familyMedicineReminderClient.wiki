@@ -10,9 +10,10 @@
 ### [3.2 Synchronization](#32-synchronization-1)
 
 * **[3.2.1 Google Cloud Messaging](#3231-google-cloud-messaging)**
-* **[3.2.2 SyncAdapter](#321-sync-adapter)**
-* **[3.2.3 JobManager](#322-job-manager)**
-* **[3.2.4 Linking](#323-linking)**
+* **[3.2.2 Retrofit](#322-retrofit)**
+* **[3.2.3 SyncAdapter](#323-sync-adapter)**
+* **[3.2.4 JobManager](#324-job-manager)**
+* **[3.2.5 Linking](#325-linking)**
 
 ### [3.3 Scheduling](#32-scheduling-1)
 
@@ -79,11 +80,13 @@ Using a client-server architecture for the system required the application to pe
 
 ### 3.2.1 Google Cloud Messaging
 
-### 3.2.2 SyncAdapter
+### 3.2.2 Retrofit
 
-### 3.2.3 JobManager
+### 3.2.3 SyncAdapter
 
-### 3.2.4 Linking 
+### 3.2.4 JobManager
+
+### 3.2.5 Linking 
 
 Linking a child to a guardian is a process that allows the guardian to supervise the child and perform operations on the child's medication and reminder data. The process consists of sending a request from the guardian application to the server, which then sends a notification to the client which the guardian is trying to link with. The patient application needs to be open (but can be navigated to any fragment) to receive the linking request sent as a notification via GCM. The notification will open a Dialog on the application which asks the patient whether he would like to link his account with the guardian. The patient client then sends the response to the server and notifies the guardian of any response. The connection is then saved on the server and an association is made in the guardian client. The guardian may also specify an alias for the user which he linked with. The sequence is represented as a diagram below.
 
