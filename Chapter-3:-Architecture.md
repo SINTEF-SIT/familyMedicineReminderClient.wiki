@@ -97,7 +97,7 @@ Skriv generelt
 
 ### 3.4.1 SQLite 
 
-![Client Package Diagram](https://raw.githubusercontent.com/SINTEF-SIT/familyMedicineReminderClient/master/wiki_static/er-diagram.png)
+![Client Package Diagram](https://raw.githubusercontent.com/SINTEF-SIT/familyMedicineReminderClient/master/wiki_static/ER-diagram.png)
 > Figure: 3.4.1 ER-Diagram of the local database
 
 ### 3.4.2 SharedPreferences
