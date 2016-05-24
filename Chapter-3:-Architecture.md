@@ -85,11 +85,15 @@ Using a client-server architecture for the system required the application to pe
 
 ### 3.2.4 Linking 
 
+Linking a child to a guardian is a process that allows the guardian to supervise the child and perform operations on the child's medication and reminder data. The process consists of sending a request from the guardian application to the server, which then sends a notification to the client which the guardian is trying to link with. The patient application needs to be open (but can be navigated to any fragment) to receive the linking request sent as a notification via GCM. The notification will open a Dialog on the application which asks the patient whether he would like to link his account with the guardian. The patient client then sends the response to the server and notifies the guardian of any response. The connection is then saved on the server and an association is made in the guardian client. The guardian may also specify an alias for the user which he linked with. The sequence is represented as a diagram below.
+
 ![Linking sequence diagram] (https://raw.githubusercontent.com/SINTEF-SIT/familyMedicineReminderClient/master/wiki_static/linking_users.png)
 
-Linking a child to a guardian is a process that allows the guardian to supervise the child and perform operations on the child's medication and reminder data. The process consists of sending a request from the guardian application to the 
+> Figure: 3.2.1 Sequence diagram showing the how a linking process works.
 
-Linking a child to a guardian requires one user of the role "patient" and one user of the role "guardian". Both of the users should have their applications open 
+Prerequisites for linking: 
+
+Linking a child to a guardian requires one user of the role "patient" and one user of the role "guardian". Both of the users should have their applications open during the linking.
 
 ## 3.3 Scheduling 
 
