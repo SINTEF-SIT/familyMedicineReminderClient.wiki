@@ -63,7 +63,7 @@ Method for creating a ViewHolder for a Medication:
     }
 
 
-By using RecyclerViews with Adapters, we can dynamically update the ViewHolders as the data changes due to deletion, updates or synchronizing. When the data contained in a RecyclerView changes, the adapter is notified by calling:     
+By using RecyclerViews with Adapters, the RecyclerViews can dynamically update the ViewHolders as the data changes due to deletion, updates or synchronizing. When the data contained in a RecyclerView changes, the adapter is notified by calling:     
 
     recView.getAdapter().notifyDataSetChanged();
 
