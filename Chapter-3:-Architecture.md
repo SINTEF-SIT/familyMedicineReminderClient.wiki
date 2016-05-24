@@ -150,11 +150,34 @@ Skriv generelt
 
 The application uses the embedded database software, SQLite, for storing Reminders, Medications and linked Users, locally. SQLite is the default database engine for Android, and is primarily used for storing structured data. The SQLite database serves as the applications primary persistent storage.   
    
-In order to create and access the database, the application utilises a helper class called MySQLiteHelper. The class got methods for query execution used for adding and retrieving data from the database, and converting the data to model objects. Fragments can instantiate MySQLiteHelper in order to accesses the database by passing the Activity of the Fragment as an argument.   
+In order to create and access the database, the application utilises a helper class called MySQLiteHelper. The class got methods for query execution used for adding and retrieving data from the database, and converting the data to model objects.   
+   
+(Example) Method for adding a Medication to the database:   
+
+    public void addMedication(Medication medication) {
+            SQLiteDatabase db = this.getWritableDatabase();
+    
+            // Prepares the statement
+            ContentValues values = new ContentValues();
+            values.put(COLUMN_MED_SERVER_ID, medication.getServerId());
+            values.put(COLUMN_OWNER_ID, medication.getOwnerId());
+            values.put(COLUMN_MED_NAME, medication.getName());
+            values.put(COLUMN_MED_COUNT, medication.getCount());
+            values.put(COLUMN_MED_UNIT, medication.getUnit());
+    
+            // Executes the query and retrieves the id of the inserted row. 
+            long insertId = db.insert(TABLE_MEDICATION, null, values);
+            // Sets the id of the Medication equal to insertId.
+            medication.setmedId(safeLongToInt(insertId));
+    
+            db.close(); // Closing database connection
+        }
+
+Fragments can instantiate MySQLiteHelper in order to accesses the database by passing the Activity of the Fragment as an argument.   
 
     new MySQLiteHelper(getActivity())   
 
-The database is accessed by various Fragments and classes. The Fragments containing a RecyclerView (MedicationListFragment, ReminderListFragment and DashBoardListFragment) accesses the database in order to populate their adapter with model objects. The classes concerned with synchronization accesses the database to add newly synchronized data.
+The database is accessed by various Fragments and classes. Fragments containing a RecyclerView (MedicationListFragment, ReminderListFragment and DashBoardListFragment) accesses the database in order to populate their adapter with model objects. The classes concerned with synchronization accesses the database to add newly synchronized data.
    
 By storing the user data both locally, and externally on the server, the user is able to use most of the functionality without an internet connection. 
 
