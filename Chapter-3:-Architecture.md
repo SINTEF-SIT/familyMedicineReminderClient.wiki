@@ -82,6 +82,21 @@ Using a client-server architecture for the system required the application to pe
 
 ### 3.2.2 Retrofit
 
+        /**
+     * REMINDER REQUESTS
+     **/
+    @GET("user/{userID}/reminder")
+    Call<List<TransportReminder>> getUserReminderList(@Path("userID") String userID);
+
+    @POST("user/{userID}/reminder")
+    Call<TransportReminder> createReminder(@Path("userID") String userID, @Body TransportReminder reminder);
+
+    @PUT("user/{userID}/reminder/{reminderID}")
+    Call<TransportReminder> updateReminder(@Path("userID") String userID, @Path("reminderID") String reminderID, @Body TransportReminder reminder);
+
+    @DELETE("user/{userID}/reminder/{reminderID}")
+    Call<Boolean> deleteReminder(@Path("userID") String userID, @Path("reminderID") String reminderID);
+
 ### 3.2.3 SyncAdapter
 
 ### 3.2.4 JobManager
