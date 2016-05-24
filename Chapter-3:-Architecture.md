@@ -82,12 +82,16 @@ Using a client-server architecture for the system required the application to pe
 
 ### 3.2.2 Retrofit
 
-        /**
+The third-party library Retrofit by Square is used to perform networking requests. The library takes care of doing the network requests on a background thread and uses callbacks to notify the application that the requests are done. In addition, it has a simple syntax which allows specifying routes to a REST API very efficiently. Below are some of the routes used in the application. They correspond to the routes on the back-end.
+
+     /**
      * REMINDER REQUESTS
      **/
     @GET("user/{userID}/reminder")
     Call<List<TransportReminder>> getUserReminderList(@Path("userID") String userID);
-
+    
+    // @Path creates a key-pair with "userID" as the key and the String userID as the value.
+    // @Body sends the whole object TransportReminder as a json-object to the server.
     @POST("user/{userID}/reminder")
     Call<TransportReminder> createReminder(@Path("userID") String userID, @Body TransportReminder reminder);
 
@@ -96,6 +100,8 @@ Using a client-server architecture for the system required the application to pe
 
     @DELETE("user/{userID}/reminder/{reminderID}")
     Call<Boolean> deleteReminder(@Path("userID") String userID, @Path("reminderID") String reminderID);
+
+
 
 ### 3.2.3 SyncAdapter
 
