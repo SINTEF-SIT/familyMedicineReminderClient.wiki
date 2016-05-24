@@ -9,7 +9,7 @@
 
 ### [3.2 Synchronization](#32-synchronization-1)
 
-* **[3.2.1 Google Cloud Messaging](#3231-google-cloud-messaging)**
+* **[3.2.1 Google Cloud Messaging](#321-google-cloud-messaging)**
 * **[3.2.2 Retrofit](#322-retrofit)**
 * **[3.2.3 SyncAdapter](#323-sync-adapter)**
 * **[3.2.4 JobManager](#324-job-manager)**
