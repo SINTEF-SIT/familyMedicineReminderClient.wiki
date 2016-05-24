@@ -15,7 +15,7 @@
 * **[3.2.4 JobManager](#324-job-manager)**
 * **[3.2.5 Linking](#325-linking)**
 
-### [3.3 Scheduling](#32-scheduling-1)
+### [3.3 Scheduling](#33-scheduling-1)
 
 * **[3.3.1 AlarmManager](#331-alarmmanager)**
 * **[3.3.2 Notifications](#332-notifications)**
