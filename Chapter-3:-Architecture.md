@@ -90,6 +90,8 @@ For instance, the server will send a notification to the guardian if a reminder 
 
 ### 3.2.2 Retrofit
 
+![Square logo](http://logonoid.com/images/square-logo.png)
+
 The third-party library Retrofit by Square is used to perform networking requests. The library takes care of doing the network requests on a background thread and uses callbacks to notify the application that the requests are done. In addition, it has a simple syntax which allows specifying routes to a REST API very efficiently. Below are some of the routes used in the application. They correspond to the routes on the back-end.
 
      /**
