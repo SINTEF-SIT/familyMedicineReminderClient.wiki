@@ -85,6 +85,10 @@ Using a client-server architecture for the system required the application to pe
 
 ### 3.2.4 Linking 
 
+Linking a child to a guardian is a process that allows the guardian to supervise the child and perform operations on the child's medication and reminder data. The process consists of sending a request from the guardian application to the 
+
+Linking a child to a guardian requires one user of the role "patient" and one user of the role "guardian". Both of the users should have their applications open 
+
 ## 3.3 Scheduling 
 
 ### 3.3.1 AlarmManager
