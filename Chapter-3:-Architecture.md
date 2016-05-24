@@ -75,6 +75,8 @@ Various Dialogs are used throughout the application. For instance, the EditRemin
 
 ## 3.2 Synchronization 
 
+Using a client-server architecture for the system required the application to perform synchronization operations to keep data consistent and updated on both client, server and additional clients subscribing to the data. These synchronizations did also have to be performed even though the application was residing in the background or killed. Therefore, the application has been designed around the Android SyncAdapter framework 
+
 ### 3.2.1 Google Cloud Messaging
 
 ### 3.2.2 SyncAdapter
