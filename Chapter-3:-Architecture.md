@@ -104,7 +104,7 @@ Skriv generelt
 
 SharedPreferences is an internal key-pair storing facility within the Android system. It is used by the AccountAdministration fragment to store settings such as snooze delay and grace period.
 
-   SharedPreferences.Editor editor = getActivity().getSharedPreferences("AccountSettings",
+    SharedPreferences.Editor editor = getActivity().getSharedPreferences("AccountSettings",
                 Context.MODE_PRIVATE).edit();
 
 ### 3.4.3 AccountManager
