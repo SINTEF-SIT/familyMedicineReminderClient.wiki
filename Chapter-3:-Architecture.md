@@ -22,6 +22,8 @@
 ### [3.4 Storage](#23-storage-1)
 
 * **[3.4.1 SQLite](#341-sqlite)**
+* **[3.4.2 SharedPreferences](#342-sharedpreferences)**
+* **[3.4.3 AccountManager](#343-accountmanager)**
 
 ## General
 
@@ -89,7 +91,13 @@ Various Dialogs are used throughout the application. For instance, the EditRemin
 
 ## 3.4 Storage 
 
-![Client Package Diagram](https://raw.githubusercontent.com/SINTEF-SIT/familyMedicineReminderClient/master/wiki_static/er-diagram.png)
-> Figure: 3.0.2 ER-Diagram of the local database
+Skriv generelt
 
 ### 3.4.1 SQLite 
+
+![Client Package Diagram](https://raw.githubusercontent.com/SINTEF-SIT/familyMedicineReminderClient/master/wiki_static/er-diagram.png)
+> Figure: 3.4.1 ER-Diagram of the local database
+
+### 3.4.2 SharedPreferences
+
+### 3.4.3 AccountManager
