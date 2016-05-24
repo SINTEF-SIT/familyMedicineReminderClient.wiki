@@ -111,7 +111,7 @@ SharedPreferences is an internal key-pair storing facility within the Android sy
 
 User data such as userID, userRole ("patient"/"guardian") and json web token is stored within the Android AccountManager framework. This design choice was made more or less by chance and it should probably have been done without the AccountManager framework as the user data is not used anywhere outside the application itself, and it could therefore be stored in the SQLite database to more closely resemble the storage of the accounts on the server. 
 
-The AccountManager is referenced through the Android system by passing the application context:
+The AccountManager is referenced through the Android system by passing the application context. Example usage from AccountAdministrationFragment:
 
     Account account = MainActivity.getAccount(context); // Gets a reference to the account.
         String userRole = AccountManager.get(context)
