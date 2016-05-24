@@ -111,11 +111,11 @@ The third-party library Retrofit by Square is used to perform networking request
     @DELETE("user/{userID}/reminder/{reminderID}")
     Call<Boolean> deleteReminder(@Path("userID") String userID, @Path("reminderID") String reminderID);
 
-To create an instance you make a call to the createRestService method of RestService:
+The application instantiates the application by making a call to the createRestService method of RestService:
 
         public static MyCyFAPPServiceAPI createRestService() { return createRestService(null); }
 
-It is configured to add a authToken to every request when such is passed to the method on instantiation. This is used for requests that needs authorisation.
+The RestService is configured to add an authToken to every request when such is passed to the method on instantiation. This is used for requests that needs authorisation on the server.
 
 ### 3.2.3 SyncAdapter
 
