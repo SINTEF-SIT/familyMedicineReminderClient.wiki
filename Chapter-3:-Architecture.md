@@ -80,6 +80,14 @@ Using a client-server architecture for the system required the application to pe
 
 ### 3.2.1 Google Cloud Messaging
 
+![Google cloud messaging logo](https://www.drupal.org/files/project-images/gcm-logo.png)
+
+To be able to communicate from the server to the Android client even though the application is closed, it is necessary to use the Google Cloud Messaging framework. The GCM framework starts a listener service that is kept alive by Google Play services to receive notifications from the server even if the application is killed. This way the server has a stable way of communicating with the application. 
+
+The server sends notifications to the client and the notifications contain which operation the server wants to notify the client of, as well as any optional data. The listener then parses the data and opens the application in the background to let it synchronize or open various dialogs.
+
+For instance, the server will send a notification to the guardian if a reminder has been forgotten and the grace period has passed. If the guardian application is closed, the Android device will route the notification to the notification drawer, or if the application is in the foreground, the incoming notification will be routed to open a dialog anywhere in the application to notify of the event.
+
 ### 3.2.2 Retrofit
 
 The third-party library Retrofit by Square is used to perform networking requests. The library takes care of doing the network requests on a background thread and uses callbacks to notify the application that the requests are done. In addition, it has a simple syntax which allows specifying routes to a REST API very efficiently. Below are some of the routes used in the application. They correspond to the routes on the back-end.
@@ -101,7 +109,11 @@ The third-party library Retrofit by Square is used to perform networking request
     @DELETE("user/{userID}/reminder/{reminderID}")
     Call<Boolean> deleteReminder(@Path("userID") String userID, @Path("reminderID") String reminderID);
 
+To create an instance you make a call to the createRestService method of RestService:
 
+        public static MyCyFAPPServiceAPI createRestService() { return createRestService(null); }
+
+It is configured to add a authToken to every request when such is passed to the method on instantiation. This is used for requests that needs authorisation.
 
 ### 3.2.3 SyncAdapter
 
