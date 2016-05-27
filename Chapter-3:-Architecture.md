@@ -135,6 +135,8 @@ Linking a child to a guardian requires one user of the role "patient" and one us
 
 ## 3.3 Scheduling 
 
+skriv generelt
+
 ### 3.3.1 AlarmManager
 
 ### 3.3.2 Notifications
