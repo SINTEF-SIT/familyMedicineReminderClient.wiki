@@ -146,7 +146,7 @@ The AlarmManager class lets the application access the alarm services of the sys
     AlarmManager alarmManager = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
     alarmManager.setRepeating(AlarmManager.RTC_WAKEUP, time, AlarmManager.INTERVAL_DAY, pendingIntent);
 
-At the scheduled time, a registered BroadcastReceiver picks up the Intent provided by the alaram. The BroadcastReceiver then performs an action based upon the data provided by the Intent.  
+At the scheduled time, the application will wake up and a registered BroadcastReceiver picks up the Intent provided by the alarm. The BroadcastReceiver then performs an action based upon the data provided by the Intent.  
 
 
 ### 3.3.2 Notifications
