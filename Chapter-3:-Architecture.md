@@ -148,7 +148,7 @@ Skriv generelt
 ![Client Package Diagram](https://raw.githubusercontent.com/SINTEF-SIT/familyMedicineReminderClient/master/wiki_static/ER-diagram.png)
 > Figure: 3.4.1 ER-Diagram of the local database
 
-The application uses the embedded database software, SQLite, for storing Reminders, Medications and linked Users, locally. SQLite is the default database engine for Android, and is primarily used for storing structured data. The SQLite database serves as the applications primary persistent storage.   
+The application uses the embedded database software, SQLite, for storing Reminders, Medications and linked Users, locally. SQLite is the default database engine for Android, and is primarily used for storing structured data. The SQLite database serves as the application's primary persistent storage.   
    
 In order to create and access the database, the application utilises a helper class called MySQLiteHelper. The class got methods for query execution used for adding and retrieving data from the database, and converting the data to model objects.   
    
