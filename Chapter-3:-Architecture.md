@@ -139,6 +139,16 @@ skriv generelt
 
 ### 3.3.1 AlarmManager
 
+The AlarmManager class lets the application access the alarm services of the system. By utilizing these services, the application is able to run at some specified point in the future. When an alarm is scheduled, an Intent object is passed as a parameter. The Intent object provides data in the form of serialized objects.   
+   
+(Example) Using AlaramManager to schedule a daily alarm:   
+
+    AlarmManager alarmManager = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
+    alarmManager.setRepeating(AlarmManager.RTC_WAKEUP, time, AlarmManager.INTERVAL_DAY, pendingIntent);
+
+At the scheduled time, a registered BroadcastReceiver picks up the Intent provided by the alaram. The BroadcastReceiver then performs an action based upon the data provided by the Intent.  
+
+
 ### 3.3.2 Notifications
 
 ## 3.4 Storage 
