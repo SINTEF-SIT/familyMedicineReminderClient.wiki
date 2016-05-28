@@ -159,7 +159,7 @@ running low on a medication.
 
 The schedule for the Notification is provided by the attached Reminder object. The object
 contains data such as start date, end date and days for when the Notification should be displayed to the user. NotificationScheduler is the class responsible for constructing and scheduling Notifcations.
-The class got methods for creating various types of Notfications, as well as scheduling them using AlarmManger.   
+The class got methods for creating various types of Notfications, as well as scheduling them using AlarmManger.
 NotificationPublisher is the BroadcastReceiver that picks up the Intent contained in the alarm.
 The class is responsible for publishing the Notifications at the right days, as well as canceling outdated Reminders.
 
