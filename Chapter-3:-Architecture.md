@@ -76,7 +76,9 @@ Various Dialogs are used throughout the application. For instance, the EditRemin
 
 ## 3.2 Synchronization 
 
-Using a client-server architecture for the system required the application to perform synchronization operations to keep data consistent and updated on both client, server and additional clients subscribing to the data. These synchronizations did also have to be performed even though the application was residing in the background or killed. Therefore, the application has been designed around the Android SyncAdapter framework 
+Using a client-server architecture for the system required the application to perform synchronization operations to keep data consistent and updated on both client, server and additional clients subscribing to the data. These synchronizations also have to be performed even though the application is residing in the background or killed. Therefore, the application has been designed around the GCM listener service and using Android `BroadcastReceiver` which wakes up the application when receiving notifications.
+
+Synchronization is built in a data driven fashion, so that receiving for instance a notification from the server will start a chain reaction of events happening in the application. The `MyGCMListenerService` class is kept alive by the Android system and does receive notifications from the Google Cloud Messaging server regardless of whether the application is alive or not. It also has the ability to start the application, which is something it does to synchronize data if a notion to do so has been sent from the server to the device. 
 
 ### 3.2.1 Google Cloud Messaging
 
@@ -111,19 +113,19 @@ The third-party library Retrofit by Square is used to perform networking request
     @DELETE("user/{userID}/reminder/{reminderID}")
     Call<Boolean> deleteReminder(@Path("userID") String userID, @Path("reminderID") String reminderID);
 
-The application instantiates the application by making a call to the createRestService method of RestService:
+The application instantiates the application by making a call to the `createRestService()` method of RestService:
 
         public static MyCyFAPPServiceAPI createRestService() { return createRestService(null); }
 
-The RestService is configured to add an authToken to every request when such is passed to the method on instantiation. This is used for requests that needs authorisation on the server.
+The RestService is configured to add an `authToken` to every request when such is passed to the method on instantiation. This is used for requests that needs authorisation on the server.
 
 ### 3.2.3 SyncAdapter
 
-The Android application uses SyncAdapter which is a part of a framework provided by google to manage synchronization. However, this should be removed in the next iteration or refactoring of the application as there was taken an decision to move away from how the framework is supposed to be used. At this time it is mainly an extra step between the GCM listener and the Synchronizer class.
+The Android application uses `SyncAdapter` which is a part of a framework provided by google to manage synchronization. However, this should be removed in the next iteration or refactoring of the application as there was taken an decision to move away from how the framework is supposed to be used. At this time it is mainly an extra step between the GCM listener and the `Synchronizer` class.
 
 ### 3.2.4 JobManager
 
-JobManager is a job queueing framework by Yigit Boyar, Google employee. The framework is used to queue up and persist network calls. Even if the application is killed, or the Android device crashes, the Jobs will be persisted and retried once network connection is established again. Each REST API call has it's own class extending the Job class which is provided by the framework. The code making the network call is put within a method called onRun() which is executed by the framework whenever there is an internet connection and the application is running. 
+`JobManager` is a job queueing framework by Yigit Boyar, Google employee. The framework is used to queue up and persist network calls. Even if the application is killed, or the Android device crashes, the Jobs will be persisted and retried once network connection is established again. Each REST API call has it's own class extending the `Job` class which is provided by the framework. The code making the network call is put within a method called `onRun()` which is executed by the framework whenever there is an internet connection and the application is running. 
 
 ### 3.2.5 Linking 
 
@@ -143,31 +145,29 @@ skriv generelt
 
 ### 3.3.1 AlarmManager
 
-The AlarmManager class lets the application access the alarm services of the system. By utilizing these services, the application is able to run at some specified point in the future. When an alarm is scheduled, an Intent object is passed as a parameter. The Intent object provides data in the form of serialized objects.   
+The `AlarmManager` class lets the application access the alarm services of the system. By utilizing these services, the application is able to run at some specified point in the future. When an alarm is scheduled, an Intent object is passed as a parameter. The `Intent` object provides data in the form of serialized objects.   
    
-(Example) Using AlaramManager to schedule a daily alarm:   
+(Example) Using `AlaramManager` to schedule a daily alarm:   
 
     AlarmManager alarmManager = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
     alarmManager.setRepeating(AlarmManager.RTC_WAKEUP, time, AlarmManager.INTERVAL_DAY, pendingIntent);
 
-At the scheduled time, the application will wake up and a registered BroadcastReceiver picks up the Intent provided by the alarm. The BroadcastReceiver then performs an action based upon the data provided by the Intent.  
+At the scheduled time, the application will wake up and a registered `BroadcastReceiver` picks up the `Intent` provided by the alarm. The `BroadcastReceiver` then performs an action based upon the data provided by the Intent.  
 
 
 ### 3.3.2 Notifications
 
 skriv mer kanskje?
 
-A Notification is a message displayed to the user outside of the application's normal user interface.
+A `Notification` is a message displayed to the user outside of the application's normal user interface.
 The application uses Notifications to notify the users when it's time to take their medication, and when they're
 running low on a medication. 
 
-The schedule for the Notification is provided by the attached Reminder object. The object
-contains data such as start date, end date and days for when the Notification should be displayed to the user. NotificationScheduler is the class responsible for constructing and scheduling Notifcations.
-The class got methods for creating various types of Notfications, as well as scheduling them using AlarmManger.
-NotificationPublisher is the BroadcastReceiver that picks up the Intent contained in the alarm.
-The class is responsible for publishing the Notifications at the right days, as well as canceling outdated Reminders.
+The schedule for the `Notification` is provided by the attached `Reminder` object. The object
+contains data such as start date, end date and days for when the `Notification` should be displayed to the user. `NotificationScheduler` is the class responsible for constructing and scheduling Notifcations.
+The class got methods for creating various types of Notifications, as well as scheduling them using `AlarmManager`. `NotificationPublisher` is the `BroadcastReceiver` that picks up the `Intent` contained in the alarm. The class is responsible for publishing the Notifications at the right days, as well as canceling outdated Reminders.
 
-Constructing a Notification:
+Constructing a `Notification`:
 
     Notification notification = new Notification.Builder(context)
                     .setContentTitle("MYCYFAPP")
@@ -184,11 +184,9 @@ Constructing a Notification:
 
 
 The different types of Notifications differs in the way they handle click events.
-Notifications concerned with Reminders/Medications got actions such as "Done" and "Snooze". These actions executes
-different types of methods, based upon the Intent provided by the Notification. MainActivity is responsible for
-handling the various Intents.
+Notifications concerned with Reminders/Medications got actions such as "Done" and "Snooze". These actions executes different types of methods, based upon the `Intent` provided by the `Notification`. `MainActivity` is responsible for handling the various Intents.
 
-Parts of the method run in MainActivity when a Notification is clicked:
+Parts of the method run in `MainActivity` when a `Notification` is clicked:
 
     protected void onNewIntent(Intent intent) {
             Reminder reminder = (Reminder) intent.getSerializableExtra("notification-reminder");
@@ -218,11 +216,11 @@ Skriv generelt
 ![Client Package Diagram](https://raw.githubusercontent.com/SINTEF-SIT/familyMedicineReminderClient/master/wiki_static/ER-diagram.png)
 > Figure: 3.4.1 ER-Diagram of the local database
 
-The application uses the embedded database software, SQLite, for storing Reminders, Medications and linked Users, locally. SQLite is the default database engine for Android, and is primarily used for storing structured data. The SQLite database serves as the application's primary persistent storage.   
+The application uses the embedded database software, `SQLite`, for storing Reminders, Medications and linked Users, locally. SQLite is the default database engine for Android, and is primarily used for storing structured data. The SQLite database serves as the application's primary persistent storage.   
    
-In order to create and access the database, the application utilises a helper class called MySQLiteHelper. The class got methods for query execution used for adding and retrieving data from the database, and converting the data to model objects.   
+In order to create and access the database, the application utilises a helper class called `MySQLiteHelper`. The class got methods for query execution used for adding and retrieving data from the database, and converting the data to model objects.   
    
-(Example) Method for adding a Medication to the database:   
+(Example) Method for adding a `Medication` to the database:   
 
     public void addMedication(Medication medication) {
             SQLiteDatabase db = this.getWritableDatabase();
@@ -243,27 +241,27 @@ In order to create and access the database, the application utilises a helper cl
             db.close(); // Closing database connection
         }
 
-Fragments can instantiate MySQLiteHelper in order to accesses the database by passing the Activity of the Fragment as an argument.   
+Fragments can instantiate `MySQLiteHelper` in order to accesses the database by passing the `Activity` of the `Fragment` as an argument.   
 
     new MySQLiteHelper(getActivity())   
 
-The database is accessed by various Fragments and classes. Fragments containing a RecyclerView (MedicationListFragment, ReminderListFragment and DashBoardListFragment) accesses the database in order to populate their adapter with model objects. The classes concerned with synchronization accesses the database to add newly synchronized data.
+The database is accessed by various Fragments and classes. Fragments containing a `RecyclerView` (MedicationListFragment, ReminderListFragment and DashBoardListFragment) accesses the database in order to populate their adapter with model objects. The classes concerned with synchronization accesses the database to add newly synchronized data.
    
 By storing the user data both locally, and externally on the server, the user is able to use most of the functionality without an internet connection. 
 
 
 ### 3.4.2 SharedPreferences
 
-SharedPreferences is an internal key-pair storing facility within the Android system. It is used by the AccountAdministration fragment to store settings such as snooze delay and grace period.
+`SharedPreferences` is an internal key-pair storing facility within the Android system. It is used by the `AccountAdministration` fragment to store settings such as snooze delay and grace period.
 
     SharedPreferences.Editor editor = getActivity().getSharedPreferences("AccountSettings",
                 Context.MODE_PRIVATE).edit();
 
 ### 3.4.3 AccountManager
 
-User data such as userID, userRole ("patient"/"guardian") and json web token is stored within the Android AccountManager framework. This design choice was made more or less by chance and it should probably have been done without the AccountManager framework as the user data is not used anywhere outside the application itself, and it could therefore be stored in the SQLite database to more closely resemble the storage of the accounts on the server. 
+User data such as userID, userRole ("patient"/"guardian") and json web token is stored within the Android `AccountManager` framework. This design choice was made more or less by chance and it should probably have been done without the AccountManager framework as the user data is not used anywhere outside the application itself, and it could therefore be stored in the SQLite database to more closely resemble the storage of the accounts on the server. 
 
-The AccountManager is referenced through the Android system by passing the application context. Example usage from AccountAdministrationFragment:
+The `AccountManager` is referenced through the Android system by passing the application context. Example usage from `AccountAdministrationFragment`:
 
     Account account = MainActivity.getAccount(context); // Gets a reference to the account.
         String userRole = AccountManager.get(context)
