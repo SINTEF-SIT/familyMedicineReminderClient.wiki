@@ -11,8 +11,8 @@
 
 * **[3.2.1 Google Cloud Messaging](#321-google-cloud-messaging)**
 * **[3.2.2 Retrofit](#322-retrofit)**
-* **[3.2.3 SyncAdapter](#323-sync-adapter)**
-* **[3.2.4 JobManager](#324-job-manager)**
+* **[3.2.3 SyncAdapter](#323-syncAdapter)**
+* **[3.2.4 JobManager](#324-jobManager)**
 * **[3.2.5 Linking](#325-linking)**
 
 ### [3.3 Scheduling](#33-scheduling-1)
