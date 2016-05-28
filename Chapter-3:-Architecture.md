@@ -121,6 +121,8 @@ The RestService is configured to add an authToken to every request when such is 
 
 ### 3.2.4 JobManager
 
+JobManager is a job queueing framework by Yigit Boyar, Google employee. The framework is used to queue up and persist network calls. Even if the application is killed, or the Android device crashes, the Jobs will be persisted and retried once network connection is established again. Each REST API call has it's own class extending the Job class which is provided by the framework. The code making the network call is put within a method called onRun() which is executed by the framework whenever there is an internet connection and the application is running. 
+
 ### 3.2.5 Linking 
 
 Linking a child to a guardian is a process that allows the guardian to supervise the child and perform operations on the child's medication and reminder data. The process consists of sending a request from the guardian application to the server, which then sends a notification to the client which the guardian is trying to link with. The patient application needs to be open (but can be navigated to any fragment) to receive the linking request sent as a notification via GCM. The notification will open a Dialog on the application which asks the patient whether he would like to link his account with the guardian. The patient client then sends the response to the server and notifies the guardian of any response. The connection is then saved on the server and an association is made in the guardian client. The guardian may also specify an alias for the user which he linked with. The sequence is represented as a diagram below.
