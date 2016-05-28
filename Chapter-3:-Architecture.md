@@ -119,6 +119,8 @@ The RestService is configured to add an authToken to every request when such is 
 
 ### 3.2.3 SyncAdapter
 
+The Android application uses SyncAdapter which is a part of a framework provided by google to manage synchronization. However, this should be removed in the next iteration or refactoring of the application as there was taken an decision to move away from how the framework is supposed to be used. At this time it is mainly an extra step between the GCM listener and the Synchronizer class.
+
 ### 3.2.4 JobManager
 
 JobManager is a job queueing framework by Yigit Boyar, Google employee. The framework is used to queue up and persist network calls. Even if the application is killed, or the Android device crashes, the Jobs will be persisted and retried once network connection is established again. Each REST API call has it's own class extending the Job class which is provided by the framework. The code making the network call is put within a method called onRun() which is executed by the framework whenever there is an internet connection and the application is running. 
