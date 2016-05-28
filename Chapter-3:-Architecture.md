@@ -151,6 +151,60 @@ At the scheduled time, the application will wake up and a registered BroadcastRe
 
 ### 3.3.2 Notifications
 
+skriv mer kanskje?
+
+A Notification is a message displayed to the user outside of the application's normal user interface.
+The application uses Notifications to notify the users when it's time to take their medication, and when they're
+running low on a medication. 
+
+The schedule for the Notification is provided by the attached Reminder object. The object
+contains data such as start date, end date and days for when the Notification should be displayed to the user. NotificationScheduler is the class responsible for constructing and scheduling Notifcations.
+The class got methods for creating various types of Notfications, as well as scheduling them using AlarmManger.   
+NotificationPublisher is the BroadcastReceiver that picks up the Intent contained in the alarm.
+The class is responsible for publishing the Notifications at the right days, as well as canceling outdated Reminders.
+
+Constructing a Notification 
+
+    Notification notification = new Notification.Builder(context)
+                    .setContentTitle("MYCYFAPP")
+                    .setContentText(reminder.getName())
+                    .setSmallIcon(R.drawable.ic_sidebar_pill)
+                    .setDefaults(Notification.DEFAULT_ALL)
+                    .setAutoCancel(true)
+                    .addAction(R.drawable.checkmark, "Done", pendingMarkAsDoneIntent)
+                    .addAction(R.drawable.ic_sidebar_alarm, "Snooze", pendingSnoozeIntent)
+                    .setContentIntent(pIntent)
+                    .build();
+            notification.flags |= Notification.FLAG_AUTO_CANCEL;
+
+
+
+The different types of Notifications differs in the way they handle click events.
+Notifications concerned with Reminders/Medications got actions such as "Done" and "Snooze". These actions executes
+different types of methods, based upon the Intent provided by the Notification. MainActivity is responsible for
+handling the various Intents.
+
+Parts of the method run in MainActivity when a Notification is clicked.
+
+    protected void onNewIntent(Intent intent) {
+            Reminder reminder = (Reminder) intent.getSerializableExtra("notification-reminder");
+            String notificationAction = intent.getStringExtra("notification-action");
+
+            if (notificationAction != null) {
+                switch (notificationAction) {
+                    case "notificationTake":
+                        notificationScheduler.handleNotificationTakenClick(reminder);
+                        break;
+                    case "notificationSnooze":
+                        notificationScheduler.handleNotificationSnoozeClick(reminder);
+                        break;
+                    case "notificationMarkAsDone":
+                        notificationScheduler.handleNotificationMarkAsDoneClick(reminder);
+                        break;
+                }
+            }
+        }
+
 ## 3.4 Storage 
 
 Skriv generelt
