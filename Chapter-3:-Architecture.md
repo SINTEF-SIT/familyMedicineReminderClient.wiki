@@ -163,7 +163,7 @@ The class got methods for creating various types of Notfications, as well as sch
 NotificationPublisher is the BroadcastReceiver that picks up the Intent contained in the alarm.
 The class is responsible for publishing the Notifications at the right days, as well as canceling outdated Reminders.
 
-Constructing a Notification 
+Constructing a Notification:
 
     Notification notification = new Notification.Builder(context)
                     .setContentTitle("MYCYFAPP")
@@ -184,7 +184,7 @@ Notifications concerned with Reminders/Medications got actions such as "Done" an
 different types of methods, based upon the Intent provided by the Notification. MainActivity is responsible for
 handling the various Intents.
 
-Parts of the method run in MainActivity when a Notification is clicked.
+Parts of the method run in MainActivity when a Notification is clicked:
 
     protected void onNewIntent(Intent intent) {
             Reminder reminder = (Reminder) intent.getSerializableExtra("notification-reminder");
