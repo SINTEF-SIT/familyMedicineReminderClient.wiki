@@ -12,8 +12,7 @@ This is the home screen and will be the first screen you see when opening the ap
 
 If you are a guardian you will see both yours and your linked users' reminders, but you can only mark your own as done.  If the linked users have not marked a reminder as taken/done, the guardian will receive a notification after a certain grace period (you can set this grace period in the settings)
 
-MÅ HA NYTT BILDE, TIDSPUNKTET ER MONGOLOID
-[[images/Dashboard.png]]
+[[images/Dashboard1.png]]
 
 
 ##Medication
