@@ -121,11 +121,38 @@ The RestService is configured to add an `authToken` to every request when such i
 
 ### 3.2.3 SyncAdapter
 
-The Android application uses `SyncAdapter` which is a part of a framework provided by google to manage synchronization. However, this should be removed in the next iteration or refactoring of the application as there was taken an decision to move away from how the framework is supposed to be used. At this time it is mainly an extra step between the GCM listener and the `Synchronizer` class.
+The Android application uses `SyncAdapter` which is a part of a framework provided by Google to handle synchronisation of data with an external server. It has one method of importance to us:
+
+    public void onPerformSync(
+            Account account,
+            Bundle extras,
+            String authority,
+            ContentProviderClient provider,
+            SyncResult syncResult)
+
+Whenever the application calls `ContentProvider.requestSync()`, this method is the one that is invoked. Beyond this, the Android framework does not provide any tools and aids in syncing data. When a request for synchronisation is received, the SyncAdapter looks at the `notificationType` and determines a course of action:
+
+* If a reminder was changed, a synchronisation of reminders is triggered.
+* If a medication was changed, a synchronisation of medication is triggered.
+
+As of now, the SyncAdapter also acts as a routing hub for notifications. This means that the SyncAdapter will also handle Google Cloud Messaging notifications that have to to with linking responses, notifications for forgotten medications etc. Ideally, the SyncAdapter should be purely for synchronisation and the functionality for handling other notifications should be moved elsewhere in a future release.
+
+---
+
+The SyncAdapter instantiates a Synchronizer object, which contains the logic for synchronising with the server. It has two methods that are of particular interest:
+
+* `syncReminders()` is called when a notification is received about a change to the reminders on the server or whenever the user initiates a sync by refreshing the list of reminders. 
+
+* `syncMedication()` is called when a notification is received about a change to the medications on the server or whenever the user initiates a sync by refreshing the list of medications.
+
+Because doing synchronisation right is exceedingly hard, we use a pretty naïve and straightforward mechanism for handling conflicts. The server is treated as the master, and any changes on the data set received from the server is mirrored on the client. This means that if there are entries in the data set received by the server that are not present on the client, these are created on the client. If there are entries on the device that are not present on the server, these are removed from the client. This is far from an ideal solution, but the best we could do with the time and resources we had during this project. 
+
 
 ### 3.2.4 JobManager
 
-`JobManager` is a job queueing framework by Yigit Boyar, Google employee. The framework is used to queue up and persist network calls. Even if the application is killed, or the Android device crashes, the Jobs will be persisted and retried once network connection is established again. Each REST API call has it's own class extending the `Job` class which is provided by the framework. The code making the network call is put within a method called `onRun()` which is executed by the framework whenever there is an internet connection and the application is running. 
+`JobManager` is a job queueing framework by Yigit Boyar, Google employee. The framework is used to queue up and persist network calls. Even if the application is killed, or the Android device crashes, the Jobs will be persisted and retried once network connection is established again. Each REST API call has its own class extending the `Job` class which is provided by the framework. The code making the network call is put within a method called `onRun()` which is executed by the framework whenever there is an internet connection and the application is running.
+
+The `JobManagerService` class is a singleton class that holds a JobManager instance. This instance can be retrieved by calling the static method `getJobManager()`. The JobManager instance is given a `ServerStatusChangeReceiver` as its networkUtil configuration option. This class will notify the JobManager instance whenever the application is able to connect to the server through the use of polling. Without this `ServerStatusChangeReceiver` the JobManager would busy wait for a connection to the server, wasting power. 
 
 ### 3.2.5 Linking 
 
