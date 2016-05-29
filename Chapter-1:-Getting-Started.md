@@ -21,3 +21,8 @@ Open Android Studio, select import project and locate the project for the client
 Download APK?
 
 LINK TIL SERVER-REPO
+
+
+##Compatibility
+
+The application is tested and developed for Android devices running API Level: 16 Android 4.1 (JELLY_BEAN) or higher.
