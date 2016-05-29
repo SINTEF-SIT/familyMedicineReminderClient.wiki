@@ -32,7 +32,7 @@ To create a new medication, press the '+' button. Enter a name and how many unit
 
 At the reminders screen you will see a list of all your reminders. Each reminder has a name, a time and a date. If the reminder is repeating, it will list which days the reminder goes off and an end date. If no end date is set, it will say ''Continuous'' and go on as long as the reminder is active. You can choose whether they are active or not with the switch. To delete a reminder, press the 'X' in the corner. 
 
-BILDE AV REMINDERS, full skjerm med FAB, må fjerne ID nummeret midt på skjermen først
+[[images/Reminders.png]]
 
 ###Create New Reminder
 
