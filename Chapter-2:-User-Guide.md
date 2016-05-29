@@ -65,4 +65,4 @@ Snooze delay sets how many minutes you want the reminder to wait until it notifi
 
 Guardians can set a grace period which sets the period where you will not get a notification if the child has failed to take their medicine.
 
-OPPDATERT BILDE
+[[images/Settings.png]]
