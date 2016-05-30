@@ -16,7 +16,7 @@ Server: https://github.com/SINTEF-SIT/familyMedicineReminder
 
 ##Import the project to Android Studio
 
-Open Android Studio, select import project and locate the project for the client. 
+Open Android Studio, select import project and locate the project for the client. Run the project on an Android mobile phone or in the virtual emulator provided by Android Studio.
 
 Download APK?
 
