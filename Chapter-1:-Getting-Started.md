@@ -1,6 +1,6 @@
 #Getting Started
 
-##Download and Install Android Studio and JDK8
+##Download and Install Android Studio and JDK 8
 
 Android Studio is Google's IDE for Android development. Follow the link below in order
 to download the IDE.
