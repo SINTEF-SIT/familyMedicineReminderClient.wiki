@@ -21,7 +21,7 @@ Server: https://github.com/SINTEF-SIT/familyMedicineReminder
 Open Android Studio, select import project and locate the project for the client.
 You need to do some slight modifications in order to run the application:
 
-1. Navigate to `\familyMedicineReminderClient\app\src\main\java\com\example\sondrehj\familymedicinereminderclient\api\RestService.java`
+1. Navigate to `/familyMedicineReminderClient/app/src/main/java/com/example/sondrehj/familymedicinereminderclient/api/RestService.java`
 2. Modify `private static final String BASE_URL = "http://serverIP:1337";` so that it matches the IP of the server.
 
 Run the project on an Android mobile phone or in the virtual emulator provided by Android Studio. Before you run it, make sure you have followed the set-up guide for the [server](https://github.com/SINTEF-SIT/familyMedicineReminder/wiki).
