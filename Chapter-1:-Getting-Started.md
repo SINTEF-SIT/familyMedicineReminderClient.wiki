@@ -2,7 +2,7 @@
 
 ##Download and Install Android Studio
 
-http://developer.android.com/tools/studio/index.html
+https://developer.android.com/studio/index.html
 Here you can download and learn more about Android Studio. It is Google's IDE for Android development.
 
 ##Fork and clone the repositories from GitHub
