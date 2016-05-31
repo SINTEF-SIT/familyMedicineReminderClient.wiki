@@ -37,6 +37,9 @@ To run the application, press 'Run app' from the 'Run' menu. If you have a suita
 There should now be an entry in the list of available emulators. Select this entry and press 'Ok'.
 The emulator should now be booting up, and the application will start after a short wait.
 
+\* You have to enable debugging in order to run the applicatin on a physical device. 
+Instructions can be found [here](https://developer.android.com/studio/run/device.html)
+
 ##Compatibility
 
 The application is tested and developed for Android devices running API Level: 16 Android 4.1 (JELLY_BEAN) or higher.
