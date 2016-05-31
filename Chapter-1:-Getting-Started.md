@@ -19,7 +19,7 @@ Forking means that you are making a copy of the project for your own use.
 
 How to fork a repository: https://help.github.com/articles/fork-a-repo/
 
-##Import the project to Android Studio
+##Import and set up the Project in Android Studio
 
 Open Android Studio, select import project and locate the project for the client.
 You need to do some slight modifications in order to run the application:
