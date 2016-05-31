@@ -4,7 +4,7 @@
 
 * **[3.1.1 MainActivity](#311-mainactivity)**
 * **[3.1.2 Fragments](#312-fragments)**
-* **[3.1.3 Adapters](#313-adapters)**
+* **[3.1.3 Adapters](#313-adapsters)**
 * **[3.1.4 Dialogs](#314-dialogs)**
 
 ### [3.2 Synchronization](#32-synchronization-1)
@@ -168,8 +168,6 @@ Linking a child to a guardian requires one user of the role "patient" and one us
 
 ## 3.3 Scheduling 
 
-skriv generelt
-
 ### 3.3.1 AlarmManager
 
 The `AlarmManager` class lets the application access the alarm services of the system. By utilizing these services, the application is able to run at some specified point in the future. When an alarm is scheduled, an Intent object is passed as a parameter. The `Intent` object provides data in the form of serialized objects.   
@@ -183,8 +181,6 @@ At the scheduled time, the application will wake up and a registered `BroadcastR
 
 
 ### 3.3.2 Notifications
-
-skriv mer kanskje?
 
 A `Notification` is a message displayed to the user outside of the application's normal user interface.
 The application uses Notifications to notify the users when it's time to take their medication, and when they're
@@ -235,8 +231,6 @@ Parts of the method run in `MainActivity` when a `Notification` is clicked:
         }
 
 ## 3.4 Storage 
-
-Skriv generelt
 
 ### 3.4.1 SQLite 
 
