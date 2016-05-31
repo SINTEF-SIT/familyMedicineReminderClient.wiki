@@ -9,12 +9,10 @@ if the Android Developer SDK is not installed, you will be asked to download thi
 
 ##Fork and clone the repositories from GitHub
 
-Go to GitHub and fork the repositories. Forking means that you are making a copy for your self. Then you have to clone the project to your computer.
-How to fork and clone: https://help.github.com/articles/fork-a-repo/
+Go to: https://github.com/SINTEF-SIT/familyMedicineReminderClient and fork the repository.
+Forking means that you are making a copy of the project for your own use.
 
-Links to the repositories: 
-Client: https://github.com/SINTEF-SIT/familyMedicineReminderClient
-Server: https://github.com/SINTEF-SIT/familyMedicineReminder
+How to fork a repository: https://help.github.com/articles/fork-a-repo/
 
 ##Import the project to Android Studio
 
