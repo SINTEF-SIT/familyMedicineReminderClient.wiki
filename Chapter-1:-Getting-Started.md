@@ -30,7 +30,7 @@ You need to do some slight modifications in order to run the application:
 Run the project on an Android mobile phone or in the virtual emulator provided by Android Studio. Before you run it, make sure you have followed the set-up guide for the [server](https://github.com/SINTEF-SIT/familyMedicineReminder/wiki).
 
 ##Running the Application
-To run the application, press 'Run app' from the 'Run' menu. If you have a suitable Android device, select it from the list. If you do not, you can use the built in Android emulator to run the application. To create an emulator, follow these steps.
+To run the application, press 'Run app' from the 'Run' menu. If you have a suitable Android device, select it from the list*. If you do not, you can use the built in Android emulator to run the application. To create an emulator, follow these steps.
 
 1. Press 'Create New Emulator' in the window that appears. 
 2. Select a suitable hardware profile, and press 'Next'. 
@@ -42,7 +42,7 @@ To run the application, press 'Run app' from the 'Run' menu. If you have a suita
 There should now be an entry in the list of available emulators. Select this entry and press 'Ok'.
 The emulator should now be booting up, and the application will start after a short wait.
 
-\* You have to enable debugging in order to run the applicatin on a physical device. 
+\* You have to enable debugging in order to run the application on a physical device. 
 Instructions can be found [here](https://developer.android.com/studio/run/device.html)
 
 ##Compatibility
