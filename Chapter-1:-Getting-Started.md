@@ -5,6 +5,8 @@
 https://developer.android.com/studio/index.html
 Here you can download and learn more about Android Studio. It is Google's IDE for Android development.
 
+if the Android Developer SDK is not installed, you will be asked to download this as well. This is done through the SDK Manager in Android Studio.
+
 ##Fork and clone the repositories from GitHub
 
 Go to GitHub and fork the repositories. Forking means that you are making a copy for your self. Then you have to clone the project to your computer.
