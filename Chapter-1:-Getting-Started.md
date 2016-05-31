@@ -1,11 +1,16 @@
 #Getting Started
 
-##Download and Install Android Studio
+##Download and Install Android Studio and Java
 
-https://developer.android.com/studio/index.html
-Here you can download and learn more about Android Studio. It is Google's IDE for Android development.
+Android Studio is Google's IDE for Android development. Follow the link below in order
+to download the IDE.
 
-if the Android Developer SDK is not installed, you will be asked to download this as well. This is done through the SDK Manager in Android Studio. In addition, Android Build Tools is required to make use of the Gradle build automation tool that is used to install dependencies.
+http://developer.android.com/tools/studio/index.html
+
+If the Android Developer SDK is not installed, you will be asked to download this as well. This is done through the SDK Manager in Android Studio. In addition, Android Build Tools is required to make use of the Gradle build automation tool that is used to install dependencies.
+
+The client also requires JDK 8 to run properly. It can be downloaded from the link below
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ##Fork the repository from GitHub
 
