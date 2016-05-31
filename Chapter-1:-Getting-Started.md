@@ -7,7 +7,7 @@ Here you can download and learn more about Android Studio. It is Google's IDE fo
 
 if the Android Developer SDK is not installed, you will be asked to download this as well. This is done through the SDK Manager in Android Studio. In addition, Android Build Tools is required to make use of the Gradle build automation tool that is used to install dependencies.
 
-##Fork and clone the repositories from GitHub
+##Fork the repository from GitHub
 
 Go to: https://github.com/SINTEF-SIT/familyMedicineReminderClient and fork the repository.
 Forking means that you are making a copy of the project for your own use.
