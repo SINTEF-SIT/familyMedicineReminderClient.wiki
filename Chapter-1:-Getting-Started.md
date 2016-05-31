@@ -25,7 +25,7 @@ Open Android Studio, select import project and locate the project for the client
 You need to do some slight modifications in order to run the application:
 
 1. Navigate to `/familyMedicineReminderClient/app/src/main/java/com/example/sondrehj/familymedicinereminderclient/api/RestService.java`
-2. Modify `private static final String BASE_URL = "http://serverIP:1337";` so that it matches the IP of the server.
+2. Modify `private static final String BASE_URL = "http://serverIP:1337";` so that it matches the IP address of the server.
 
 ##Running the Application
 To run the application, press 'Run app' from the 'Run' menu. If you have a suitable Android device, select it from the list*. If you do not, you can use the built in Android emulator to run the application. To create an emulator, follow these steps.
