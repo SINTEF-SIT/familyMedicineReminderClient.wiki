@@ -20,6 +20,19 @@ Server: https://github.com/SINTEF-SIT/familyMedicineReminder
 
 Open Android Studio, select import project and locate the project for the client. Run the project on an Android mobile phone or in the virtual emulator provided by Android Studio. Before you run it, make sure you have followed the set-up guide for the [server](https://github.com/SINTEF-SIT/familyMedicineReminder/wiki).
 
+##Running the Application
+To run the application, press 'Run app' from the 'Run' menu. If you have a suitable Android device, select it from the list. If you do not, you can use the built in Android emulator to run the application. To create an emulator, follow these steps.
+
+1. Press 'Create New Emulator' in the window that appears. 
+2. Select a suitable hardware profile, and press 'Next'. 
+3. If no Android system images are installed, press the 'Download'-button next to the desired version. 
+4. Let the download complete and press 'Finish'.
+5. Select the system image you just downloaded, and press 'Next'.
+6. Press 'Finish'.
+
+There should now be an entry in the list of available emulators. Select this entry and press 'Ok'.
+The emulator should now be booting up, and the application will start after a short wait.
+
 ##Compatibility
 
 The application is tested and developed for Android devices running API Level: 16 Android 4.1 (JELLY_BEAN) or higher.
