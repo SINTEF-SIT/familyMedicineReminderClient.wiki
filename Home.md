@@ -14,8 +14,8 @@ This is the Android client for the back-end server [FamilyMedicineReminder](http
 [Chapter 5: Libraries](https://github.com/SINTEF-SIT/familyMedicineReminderClient/wiki/Chapter-5:-Libraries)    
 
 ###Collaborators###
-* Martin Dørum
 * Eirik Vikanes
+* Martin Dørum
 * Sondre Hjetland
 * Nikolai Hegelstad
 * Hanna Sollie Storaker
