@@ -14,13 +14,12 @@ This is the Android client for the back-end server [FamilyMedicineReminder](http
 [Chapter 5: Libraries](https://github.com/SINTEF-SIT/familyMedicineReminderClient/wiki/Chapter-5:-Libraries)    
 
 ###Collaborators###
-
-* Nikolai Hegelstad
 * Martin Dørum
-* Hanna Sollie Storaker
-* Sondre Hjetland
-* Sondre Widmark
 * Eirik Vikanes
+* Sondre Hjetland
+* Nikolai Hegelstad
+* Sondre Johan Widmark
+* Hanna Sollie Storaker
 
 ###License###
 This project is licensed with the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0)
